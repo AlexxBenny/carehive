@@ -302,7 +302,7 @@ def get_ai_response(prompt):
             response = requests.post(
                 "https://openrouter.ai/api/v1/chat/completions",
                 headers={
-                    "Authorization": "Bearer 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",
+                    "Authorization": "<YOUR_API_KEY_HERE",
                     "Content-Type": "application/json",
                     "HTTP-Referer": "http://localhost:5000",
                     "X-Title": "First Aid Chatbot"
@@ -463,5 +463,6 @@ For the situation you described: "{emergency_lower}"
 - Severe bleeding
 - Signs of shock
 - Any life-threatening emergency
+
 
 **This is general guidance. For specific medical emergencies, always call 911 first.**"""
